@@ -1,0 +1,8 @@
+/target/
+*.jdi.tmp
+jdi-keybindings.bin
+jdi-mousebindings.bin
+jdi-input.bin
+jdi-swatches.bin
+jdi-view.bin
+jdi-settings.bin
